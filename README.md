@@ -8,6 +8,7 @@ Homebrew formulae for [Baseline](https://github.com/baseline-lang/baseline), [Ma
 brew install dawson-design/tap/baseline
 brew install dawson-design/tap/manifest
 brew install dawson-design/tap/github-prs
+brew install dawson-design/tap/rex-bots
 ```
 
 ## Available Formulae
@@ -17,6 +18,7 @@ brew install dawson-design/tap/github-prs
 | `baseline` | Strongly typed, effect-based programming language |
 | `manifest` | Living feature documentation for AI-driven development |
 | `github-prs` | List of your GitHub PRs for a Rex tab |
+| `rex-bots` | Bots that give Claude a prompt on a schedule in Rex |
 
 ## Updating
 
@@ -25,6 +27,7 @@ brew update
 brew upgrade baseline
 brew upgrade manifest
 brew upgrade github-prs
+brew upgrade rex-bots
 ```
 
 ## License
