@@ -1,19 +1,19 @@
 class RexBots < Formula
   desc "Bots that give Claude a prompt on a schedule in Rex"
   homepage "https://github.com/dawson-design/rex-mods"
-  version "1.1.0"
+  version "1.1.1"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/dawson-design/rex-mods/releases/download/rex-bots-v1.1.0/rex-bots-1.1.0-arm64.tar.gz"
-      sha256 "e66c6f3d75815b9ed4f9f27262c6d0dbc5bb9ade1d2822713cab71b536348a05"
+      url "https://github.com/dawson-design/rex-mods/releases/download/rex-bots-v1.1.1/rex-bots-1.1.1-arm64.tar.gz"
+      sha256 "05954a9c66e881c85cc265b8942b2fa2c6cf1e5871c5eaf07cd2fc0804c2a8f5"
     end
     on_intel do
-      url "https://github.com/dawson-design/rex-mods/releases/download/rex-bots-v1.1.0/rex-bots-1.1.0-x86_64.tar.gz"
-      sha256 "836a1ad158e1f20b176bd18ac570f69a925e3b9fb528fad8b473b6ba7cc79b0e"
+      url "https://github.com/dawson-design/rex-mods/releases/download/rex-bots-v1.1.1/rex-bots-1.1.1-x86_64.tar.gz"
+      sha256 "8093b4dd8ac35fb49ff9fc064a00f45a2b8bfc152179809e2c3e493c3e325faf"
     end
   end
 
