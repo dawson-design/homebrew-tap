@@ -1,7 +1,7 @@
 class RexPrs < Formula
   desc "List of your GitHub PRs for a Rex tab"
   homepage "https://github.com/dawson-design/rex-mods"
-  version "2.2.0"
+  version "2.3.0"
   license "MIT"
 
   depends_on "gh"
@@ -9,12 +9,12 @@ class RexPrs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dawson-design/rex-mods/releases/download/rex-prs-v2.2.0/rex-prs-2.2.0-arm64.tar.gz"
-      sha256 "e0af79017ecfdad472c380007d77fc997519e3c7606d849684dba7f6813795d5"
+      url "https://github.com/dawson-design/rex-mods/releases/download/rex-prs-v2.3.0/rex-prs-2.3.0-arm64.tar.gz"
+      sha256 "25d454d52bf7b94c20f42631aceafb43eb59f7f6ec59974b79766b8a24f9752c"
     end
     on_intel do
-      url "https://github.com/dawson-design/rex-mods/releases/download/rex-prs-v2.2.0/rex-prs-2.2.0-x86_64.tar.gz"
-      sha256 "7009c8370949ada5a683bc6040b39e4cc7e9bbe59cc442ecce7c193defcebf06"
+      url "https://github.com/dawson-design/rex-mods/releases/download/rex-prs-v2.3.0/rex-prs-2.3.0-x86_64.tar.gz"
+      sha256 "91748a9e2e7b5460b9b2362278d1a446fa48a355a9a32b08fb328d318394fe5e"
     end
   end
 
